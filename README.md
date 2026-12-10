@@ -55,4 +55,4 @@ O código está em [controle-PI-display-LCD/controle-PI-display-LCD.ino](control
 
 ## Vídeo de demonstração
 
-[Assista no YouTube](https://www.youtube.com/watch?v=LINK_DO_VIDEO)
+[Assista no YouTube](https://youtu.be/iqwPuwHYg)
